@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@line/liff": "^2.23.0",
+    "@line/liff": "^2.32.0",
     "axios": "^1.6.2",
     "date-fns": "^3.0.0",
     "lucide-react": "^0.294.0",
