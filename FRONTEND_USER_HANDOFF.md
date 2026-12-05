@@ -1,5 +1,8 @@
 # 📋 SPSC LoanEasy — Frontend_User Handoff
 
+> ⚠️ **เอกสารเก่า (ก.พ. 2569)** — ข้อมูล branch/remote/auth (localStorage token) ในไฟล์นี้ล้าสมัยแล้ว
+> คู่มือปัจจุบันคือ [`CLAUDE.md`](CLAUDE.md) — เก็บไฟล์นี้ไว้ดูรายละเอียด UI/ประวัติเท่านั้น
+
 > **วันที่อัปเดต:** 11 ก.พ. 2569 (v9)  
 > **Branch:** `fix/separate-queueeasy-from-loaneasy`  
 > **GitHub:** `Diffking/loanhub-backend-production`
