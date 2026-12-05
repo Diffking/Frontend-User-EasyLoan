@@ -580,7 +580,8 @@ export const AuthProvider = ({ children }) => {
       const apiNetType = getNetworkTypeForAPI(); // ✅ ส่ง cellular ใน LINE browser
       await handleLiffLogin(token, devId, apiNetType);
     } else {
-      liff.login();
+      // ส่งกลับหน้าแรกเสมอ — LINE Login ยอมรับเฉพาะ Callback URL ที่ลงทะเบียนตรงตัว (หน้าย่อยเช่น /my-loans → 400)
+      liff.login({ redirectUri: `${window.location.origin}/` });
     }
   };
 
