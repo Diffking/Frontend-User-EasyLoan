@@ -11,7 +11,7 @@ import liff from "@line/liff";
 import { liffAuthAPI, authAPI, committeeAPI, setSessionToken } from "../api/axios";
 import toast from "react-hot-toast";
 
-const LIFF_ID = "2008944602-9ZeFomU2";
+const LIFF_ID = import.meta.env.VITE_LIFF_ID || "2008944602-9ZeFomU2";
 
 // ============================================================
 // ✅ Timeout (ms)
