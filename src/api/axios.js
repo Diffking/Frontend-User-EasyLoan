@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const API_URL = import.meta.env.VITE_API_URL || 'https://api.loanspsc.com'
+const API_URL = import.meta.env.VITE_API_URL || 'https://api.easyloanspsc.org'
 
 // ============================================================
 // Session: ใช้ httpOnly cookie ที่ backend ตั้งให้ (JS อ่านไม่ได้ → XSS ขโมย token ไม่ได้)
